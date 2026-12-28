@@ -408,6 +408,32 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
 .anim .lightbox.open img{animation:lbZoom .45s var(--ease) both}
 @keyframes lbZoom{from{opacity:0;transform:scale(.94) translateY(14px)}to{opacity:1;transform:none}}
 .anim .lightbox img.lb-swap{animation:lbSwap .38s var(--ease) both}
+
+/* ===== gallery motion layer v2 ===== */
+/* photos fade up from a soft blur as they decode, instead of popping in */
+.g-btn img{transition:transform .65s var(--ease),filter .55s ease,opacity .6s var(--ease)}
+.g-btn img.img-pending{opacity:0;filter:blur(9px)}
+.g-item{will-change:transform}
+/* a touch more travel on the scroll reveal */
+.anim .g-item{transform:translateY(30px) scale(.965)}
+.anim .g-item.in{transform:none}
+/* lightbox closes as smoothly as it opens */
+.lightbox{opacity:1;transition:opacity .24s var(--ease-soft)}
+.lightbox img{transition:transform .28s var(--ease),opacity .24s var(--ease)}
+.lightbox .lb-cap,.lightbox .lb-count,.lightbox .lb-btn{transition:opacity .18s ease}
+.lightbox.closing{display:flex;pointer-events:none}
+.anim .lightbox.open.closing{animation:lbFadeOut .24s var(--ease-soft) both}
+.anim .lightbox.open.closing img{animation:lbZoomOut .24s var(--ease) both}
+.anim .lightbox.open.closing .lb-cap,
+.anim .lightbox.open.closing .lb-count,
+.anim .lightbox.open.closing .lb-btn{animation:lbFadeOut .18s ease both}
+@keyframes lbFadeOut{from{opacity:1}to{opacity:0}}
+@keyframes lbZoomOut{from{opacity:1;transform:none}to{opacity:0;transform:scale(.93)}}
+/* next / previous slide, direction aware */
+@keyframes lbNext{from{opacity:.15;transform:translateX(-28px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes lbPrev{from{opacity:.15;transform:translateX(28px) scale(.985)}to{opacity:1;transform:none}}
+.lb-swap-next{animation:lbNext .4s var(--ease) both}
+.lb-swap-prev{animation:lbPrev .4s var(--ease) both}
 @keyframes lbSwap{from{opacity:.25;transform:scale(.985)}to{opacity:1;transform:none}}
 .lb-btn{transition:transform .28s var(--ease),background .25s ease,border-color .25s ease}
 .lb-btn:hover{background:rgba(70,45,20,.92);border-color:rgba(234,178,106,.7)}
@@ -457,6 +483,8 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
   .reveal,.g-item{opacity:1!important;transform:none!important}
   .g-btn img{transform:none!important}
   .scroll-progress{display:none}
+  .g-btn img.img-pending{opacity:1!important;filter:none!important}
+  .lightbox.closing{opacity:0!important}
 }
 
 /* print */
@@ -773,15 +801,28 @@ body:not(.scrolled-far) .float-wa{opacity:0;transform:translateY(12px) scale(.85
   });
   updateCount();
 
+  /* fade each photo in once it decodes (no pop-in) */
+  items.forEach(function(item){
+    var img=item.querySelector('img'); if(!img)return;
+    function done(){img.classList.remove('img-pending');img.removeEventListener('load',done);}
+    if(img.complete&&img.naturalWidth>0)return;
+    img.classList.add('img-pending');
+    img.addEventListener('load',done);
+    img.addEventListener('error',done);
+  });
+
   var lb=document.getElementById('lightbox'), lbImg=document.getElementById('lbImg'),
       lbCap=document.getElementById('lbCap'), lbCount=document.getElementById('lbCount'), cur=0;
   function show(idx){
     var vis=visible(); if(!vis.length)return;
+    var prev=cur;
     cur=((idx%vis.length)+vis.length)%vis.length;
     var img=vis[cur].querySelector('img');
     lbImg.src=img.src; lbImg.alt=img.alt;
     if(animOn&&lb.classList.contains('open')){
-      lbImg.classList.remove('lb-swap');void lbImg.offsetWidth;lbImg.classList.add('lb-swap');
+      lbImg.classList.remove('lb-swap','lb-swap-next','lb-swap-prev');
+      void lbImg.offsetWidth;
+      lbImg.classList.add(cur>prev?'lb-swap-next':'lb-swap-prev');
     }
     lbCap.textContent=img.alt;
     lbCount.textContent=(cur+1)+' / '+vis.length;
@@ -790,12 +831,24 @@ body:not(.scrolled-far) .float-wa{opacity:0;transform:translateY(12px) scale(.85
     item.querySelector('.g-btn').addEventListener('click',function(){
       var vis=visible();
       show(vis.indexOf(item));
+      lb.classList.remove('closing');
       lb.classList.add('open');
       document.body.style.overflow='hidden';
       document.getElementById('lbClose').focus();
     });
   });
-  function close(){lb.classList.remove('open');document.body.style.overflow='';}
+  var closing=false;
+  function close(){
+    if(!lb.classList.contains('open')||closing)return;
+    if(!animOn){lb.classList.remove('open');document.body.style.overflow='';return;}
+    closing=true;
+    lb.classList.add('closing');
+    setTimeout(function(){
+      lb.classList.remove('open','closing');
+      document.body.style.overflow='';
+      closing=false;
+    },240);
+  }
   document.getElementById('lbClose').addEventListener('click',close);
   document.getElementById('lbNext').addEventListener('click',function(){show(cur+1)});
   document.getElementById('lbPrev').addEventListener('click',function(){show(cur-1)});
