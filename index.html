@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="أنا وليد مجدي بدير محمد، باريستا ومسؤول بار. ده معرض شغلي وحكايتي: قهوة ولاتيه آرت، كوكتيلات وعصائر طازجة، وأطباق فاكهة من إيدي.">
+<link rel="icon" href="data:,">
+<title>وليد مجدي — باريستا ومسؤول بار</title>
+<script>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim');}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#150d06; --bg2:#1e130a; --panel:#241709; --panel2:#2c1c0d;
+  --ink:#f7ecdc; --muted:#cdb59a; --faint:#a68d6f;
+  --copper:#c98a4b; --amber:#eab26a; --line:#3d2a16;
+  --wa:#1faa55; --wa-ink:#ffffff;
+  --shadow:0 18px 44px rgba(0,0,0,.45);
+  --radius:18px;
+}
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#f6efe4; --bg2:#efe4d2; --panel:#fffaf1; --panel2:#f3e8d5;
+    --ink:#2c1a0c; --muted:#5f4a33; --faint:#8a7154;
+    --copper:#a06a35; --amber:#b07a45; --line:#e0cdb0;
+    --shadow:0 14px 34px rgba(90,58,25,.16);
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Cairo',system-ui,sans-serif;background:var(--bg);color:var(--ink);
+  line-height:1.75;font-size:17px;
+  padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 74px);
+}
+@media(min-width:861px){body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:20px}
+bdi{direction:ltr;unicode-bidi:isolate}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:18px;min-height:60px}
+.brand{font-weight:900;font-size:19px;text-decoration:none;white-space:nowrap}
+.brand span{color:var(--amber)}
+.nav-links{display:flex;gap:4px;margin-inline-start:auto}
+.nav-links a{text-decoration:none;font-weight:700;font-size:15px;color:var(--muted);padding:8px 12px;border-radius:10px;min-height:40px;display:inline-flex;align-items:center}
+.nav-links a:hover{color:var(--ink);background:var(--panel2)}
+.nav-wa{background:var(--wa);color:var(--wa-ink);text-decoration:none;font-weight:800;font-size:15px;
+  padding:9px 18px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;min-height:42px;white-space:nowrap}
+@media(max-width:760px){.nav-links{display:none}.nav-wa{margin-inline-start:auto}}
+
+/* hero */
+.hero{background:
+  radial-gradient(900px 480px at 85% -10%,rgba(201,138,75,.28),transparent 60%),
+  radial-gradient(700px 420px at 5% 110%,rgba(31,170,85,.14),transparent 60%),
+  linear-gradient(160deg,#201307,#150d06 70%);
+  color:#f7ecdc;border-bottom:1px solid #3d2a16}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:56px 0 64px}
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(31,170,85,.16);border:1px solid rgba(31,170,85,.55);
+  color:#8fe3ae;font-weight:800;font-size:15px;padding:7px 16px;border-radius:999px}
+.badge i{width:9px;height:9px;border-radius:50%;background:#2ee06f;box-shadow:0 0 0 4px rgba(46,224,111,.22)}
+.hero h1{font-size:clamp(38px,6vw,62px);font-weight:900;line-height:1.25;margin:20px 0 6px}
+.hero .role{font-size:clamp(19px,2.6vw,25px);font-weight:800;color:var(--amber)}
+.hero .role small{display:block;font-size:.68em;color:#cdb59a;font-weight:600;letter-spacing:.02em}
+.hero p.lead{color:#e2d2ba;font-size:18px;margin:16px 0 26px;max-width:34em}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;font-size:16.5px;
+  padding:13px 24px;border-radius:14px;min-height:52px;border:1px solid transparent;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#178a44}
+.btn-ghost{background:rgba(247,236,220,.07);color:#f7ecdc;border-color:rgba(247,236,220,.35)}
+.btn-ghost:hover{background:rgba(247,236,220,.14)}
+.hero-media{position:relative}
+.hero-media .main{width:100%;height:560px;object-fit:cover;object-position:center 22%;border-radius:24px;box-shadow:var(--shadow);border:1px solid rgba(234,178,106,.35)}
+.portrait-card{position:absolute;bottom:18px;inset-inline-start:18px;display:flex;align-items:center;gap:13px;
+  background:rgba(21,13,6,.88);border:1px solid rgba(234,178,106,.45);border-radius:16px;padding:10px 16px 10px 12px;backdrop-filter:blur(6px)}
+.portrait-card img{width:58px;height:58px;border-radius:12px;object-fit:cover;object-position:top}
+.portrait-card b{display:block;font-size:16.5px;line-height:1.4}
+.portrait-card span{font-size:13.5px;color:#cdb59a}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:30px;padding:38px 0 46px}
+  .hero-media .main{height:440px}
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(234,178,106,.25)}
+.stat{padding:20px 14px;text-align:center}
+.stat+.stat{border-inline-start:1px solid rgba(234,178,106,.18)}
+.stat b{display:block;font-size:21px;font-weight:900;color:var(--amber);line-height:1.4}
+.stat span{font-size:14px;color:#cdb59a}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-inline-start:none}.stat{border-top:1px solid rgba(234,178,106,.12)}}
+
+/* sections */
+section{padding:66px 0 8px}
+.sec-head{margin-bottom:30px;max-width:44em}
+.sec-head h2{font-size:clamp(27px,4vw,37px);font-weight:900;line-height:1.35}
+.sec-head h2 em{font-style:normal;color:var(--copper)}
+.sec-head p{color:var(--muted);margin-top:8px}
+.rule{width:64px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--copper),var(--amber));margin-bottom:16px}
+
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:center}
+.about-grid img{width:100%;height:480px;object-fit:cover;object-position:center 18%;border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-grid p{color:var(--muted);margin-bottom:14px;font-size:17.5px}
+.about-grid p b{color:var(--ink)}
+.spec-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.spec{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 15px;font-weight:700;font-size:14.5px}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}.about-grid img{height:380px}}
+
+/* timeline */
+.timeline{position:relative;margin-inline-start:10px;padding-inline-start:34px}
+.timeline::before{content:"";position:absolute;inset-inline-start:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--copper),var(--line))}
+.job{position:relative;padding-bottom:34px}
+.job:last-child{padding-bottom:6px}
+.job::before{content:"";position:absolute;inset-inline-start:-34px;top:9px;width:16px;height:16px;border-radius:50%;
+  background:var(--bg);border:3px solid var(--copper)}
+.job-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px}
+.job h3{font-size:21px;font-weight:900}
+.job .date{color:var(--copper);font-weight:800;font-size:15px;background:var(--panel2);border:1px solid var(--line);padding:2px 13px;border-radius:999px}
+.job .org{color:var(--muted);font-weight:700;margin:2px 0 8px}
+.job ul{list-style:none;color:var(--muted)}
+.job li{padding-inline-start:20px;position:relative;margin-bottom:4px}
+.job li::before{content:"•";position:absolute;inset-inline-start:4px;color:var(--copper);font-weight:900}
+
+/* skills */
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.skill{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.skill h3{font-size:19px;font-weight:900;margin-bottom:14px;display:flex;align-items:center;gap:11px}
+.skill h3 svg{flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px;font-weight:600;color:var(--muted)}
+.cred{margin-top:18px;background:linear-gradient(135deg,var(--panel2),var(--panel));border:1px solid var(--line);
+  border-radius:var(--radius);padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cred h3{font-size:17px;font-weight:900;color:var(--copper);margin-bottom:6px}
+.cred p{color:var(--muted)}
+@media(max-width:760px){.skills,.cred{grid-template-columns:1fr}}
+
+/* gallery */
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:26px}
+.tab{font-family:inherit;font-size:15.5px;font-weight:800;cursor:pointer;border-radius:999px;padding:10px 20px;min-height:46px;
+  background:var(--panel);color:var(--muted);border:1px solid var(--line);transition:all .15s ease}
+.tab:hover{color:var(--ink);border-color:var(--copper)}
+.tab[aria-selected="true"]{background:var(--copper);border-color:var(--copper);color:#fff8ee}
+.gallery{columns:3;column-gap:16px}
+@media(max-width:900px){.gallery{columns:2}}
+.g-item{break-inside:avoid;margin-bottom:16px;position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.g-item.hide{display:none}
+.g-btn{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.g-btn img{width:100%;height:auto;transition:transform .35s ease}
+.g-item:hover .g-btn img{transform:scale(1.04)}
+.g-item figcaption{position:absolute;bottom:0;inset-inline:0;padding:26px 14px 10px;font-size:13.5px;font-weight:800;color:#fff;
+  background:linear-gradient(transparent,rgba(10,5,2,.82));pointer-events:none}
+.g-count{color:var(--faint);font-size:14.5px;margin-top:6px}
+
+/* video */
+.videos{display:grid;grid-template-columns:repeat(2,minmax(0,380px));gap:26px;justify-content:center}
+.v-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.v-card video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+.v-meta{padding:16px 20px 18px}
+.v-meta h3{font-size:18.5px;font-weight:900;line-height:1.5}
+.v-meta p{color:var(--muted);font-size:15px;margin-top:4px}
+.v-dur{display:inline-block;margin-top:10px;color:var(--copper);font-weight:800;font-size:13.5px;
+  background:var(--panel2);border:1px solid var(--line);padding:2px 12px;border-radius:999px}
+@media(max-width:700px){.videos{grid-template-columns:minmax(0,380px)}}
+
+/* contact */
+.contact{margin:70px 0 0;background:
+  radial-gradient(800px 400px at 90% 0%,rgba(201,138,75,.25),transparent 60%),
+  linear-gradient(160deg,#241709,#150d06 75%);
+  color:#f7ecdc;border-top:1px solid #3d2a16;padding:64px 0 58px}
+.contact h2{font-size:clamp(27px,4vw,38px);font-weight:900}
+.contact p{color:#e2d2ba;margin:10px 0 28px;max-width:38em}
+.contact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.ccard{background:rgba(247,236,220,.06);border:1px solid rgba(234,178,106,.3);border-radius:16px;padding:20px;text-decoration:none;display:block;min-height:44px}
+.ccard span{display:block;font-size:13.5px;color:#cdb59a;font-weight:700;margin-bottom:4px}
+.ccard b{font-size:17.5px;word-break:break-word}
+a.ccard:hover{background:rgba(247,236,220,.11)}
+@media(max-width:760px){.contact-cards{grid-template-columns:1fr}}
+footer{padding:22px 0 30px;color:var(--faint);font-size:14px;text-align:center}
+
+/* sticky mobile bar + floating */
+.mobile-bar{position:fixed;bottom:0;inset-inline:0;z-index:50;display:none;gap:8px;
+  padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.mobile-bar a{flex:1;text-align:center;text-decoration:none;font-weight:800;font-size:14.5px;border-radius:13px;
+  padding:13px 4px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}
+.mb-wa{background:var(--wa);color:#fff;flex:1.15}
+.mb-alt{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}
+@media(max-width:860px){.mobile-bar{display:flex}}
+.float-wa{position:fixed;bottom:26px;inset-inline-start:22px;z-index:50;width:60px;height:60px;border-radius:50%;
+  background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(0,0,0,.4)}
+@media(max-width:860px){.float-wa{display:none}}
+
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:80;background:rgba(8,4,1,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(94vw,860px);max-height:76vh;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.lb-cap{color:#f7ecdc;font-weight:700;margin-top:16px;text-align:center;font-size:16px}
+.lb-count{color:#cdb59a;font-size:13.5px;margin-top:2px;direction:ltr;unicode-bidi:isolate}
+.lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid rgba(247,236,220,.4);
+  background:rgba(36,23,9,.85);color:#f7ecdc;font-size:24px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-family:inherit}
+.lb-prev{inset-inline-start:14px}.lb-next{inset-inline-end:14px}
+.lb-close{top:16px;transform:none;inset-inline-end:16px}
+@media(max-width:600px){.lb-btn{width:46px;height:46px}}
+
+/* ===== professional motion layer ===== */
+:root{--ease:cubic-bezier(.22,1,.36,1);--ease-soft:cubic-bezier(.33,1,.68,1)}
+::selection{background:var(--copper);color:#fff8ee}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+.scroll-progress{position:fixed;top:0;inset-inline:0;height:3px;z-index:70;pointer-events:none;
+  background:linear-gradient(90deg,var(--amber),var(--copper));transform:scaleX(0);transform-origin:right center}
+html[dir="rtl"] .scroll-progress{transform-origin:right center}
+
+/* nav */
+.nav{transition:box-shadow .35s var(--ease-soft),background .35s var(--ease-soft)}
+.nav.scrolled{box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.nav-links a{position:relative;transition:color .25s ease,background .25s ease}
+.nav-links a::after{content:"";position:absolute;inset-inline:14px;bottom:5px;height:2px;border-radius:2px;
+  background:var(--amber);transform:scaleX(0);transform-origin:right center;transition:transform .35s var(--ease)}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+.nav-links a.active{color:var(--ink);background:var(--panel2)}
+.nav-wa{transition:transform .25s var(--ease),box-shadow .25s ease,background .25s ease}
+.anim .nav{animation:navIn .7s var(--ease) both}
+@keyframes navIn{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+
+/* hero entrance + ambience */
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;pointer-events:none;
+  top:-320px;inset-inline-start:-180px;background:radial-gradient(circle,rgba(234,178,106,.20),transparent 65%)}
+.anim .hero::before{animation:glowDrift 11s ease-in-out infinite alternate}
+@keyframes glowDrift{from{transform:translate(0,0) scale(1)}to{transform:translate(70px,44px) scale(1.12)}}
+.hero .wrap{position:relative;z-index:1}
+.anim .hero .badge{animation:heroUp .85s var(--ease) .05s both}
+.anim .hero h1{animation:heroUp .95s var(--ease) .16s both}
+.anim .hero .role{animation:heroUp .9s var(--ease) .3s both}
+.anim .hero p.lead{animation:heroUp .9s var(--ease) .42s both}
+.anim .hero .cta-row{animation:heroUp .9s var(--ease) .54s both}
+.anim .hero-media{animation:heroMedia 1.1s var(--ease) .28s both}
+.anim .portrait-card{animation:heroUp .85s var(--ease) .82s both,floatY 6s ease-in-out 1.8s infinite}
+.anim .stat{animation:heroUp .85s var(--ease) both}
+.anim .stat:nth-child(1){animation-delay:.62s}.anim .stat:nth-child(2){animation-delay:.72s}
+.anim .stat:nth-child(3){animation-delay:.82s}.anim .stat:nth-child(4){animation-delay:.92s}
+@keyframes heroUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes heroMedia{from{opacity:0;transform:translateY(30px) scale(.965)}to{opacity:1;transform:none}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.anim .hero-media .main{animation:kenBurns 16s ease-in-out infinite alternate}
+@keyframes kenBurns{from{transform:scale(1)}to{transform:scale(1.055)}}
+.badge i{position:relative}
+.anim .badge i{animation:dotPulse 2.4s ease-out infinite}
+@keyframes dotPulse{0%{box-shadow:0 0 0 0 rgba(46,224,111,.45)}70%{box-shadow:0 0 0 9px rgba(46,224,111,0)}100%{box-shadow:0 0 0 0 rgba(46,224,111,0)}}
+
+/* buttons */
+.btn{position:relative;overflow:hidden;transition:transform .28s var(--ease),background .25s ease,box-shadow .28s ease,border-color .25s ease}
+.btn::after{content:"";position:absolute;top:0;bottom:0;width:55%;inset-inline-start:-70%;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-18deg);
+  transition:inset-inline-start .65s var(--ease-soft)}
+.btn:hover::after{inset-inline-start:120%}
+.mobile-bar a{transition:transform .2s var(--ease),background .25s ease}
+.mobile-bar a:active{transform:scale(.97)}
+.anim .mobile-bar{animation:barIn .75s var(--ease) .55s both}
+@keyframes barIn{from{transform:translateY(110%)}to{transform:none}}
+.anim .float-wa{animation:floatIn .7s var(--ease) .9s both,waPulse 2.8s ease-out 1.8s infinite}
+@keyframes floatIn{from{opacity:0;transform:translateY(22px) scale(.8)}to{opacity:1;transform:none}}
+@keyframes waPulse{0%{box-shadow:0 12px 28px rgba(0,0,0,.4),0 0 0 0 rgba(31,170,85,.45)}
+  70%{box-shadow:0 12px 28px rgba(0,0,0,.4),0 0 0 16px rgba(31,170,85,0)}
+  100%{box-shadow:0 12px 28px rgba(0,0,0,.4),0 0 0 0 rgba(31,170,85,0)}}
+.float-wa{transition:transform .3s var(--ease)}
+.ccard{transition:transform .32s var(--ease),background .25s ease,border-color .25s ease}
+
+/* scroll reveal: sections + heading choreography */
+.anim .reveal{opacity:0;transform:translateY(30px);
+  transition:opacity .85s var(--ease),transform .85s var(--ease)}
+.anim .reveal.in{opacity:1;transform:none}
+.anim .reveal .sec-head .rule{transform:scaleX(0);transform-origin:right center;
+  transition:transform .8s var(--ease) .12s}
+.anim .reveal.in .sec-head .rule{transform:scaleX(1)}
+.anim .reveal .sec-head h2{opacity:0;transform:translateY(16px);
+  transition:opacity .75s var(--ease) .14s,transform .75s var(--ease) .14s}
+.anim .reveal .sec-head p{opacity:0;transform:translateY(14px);
+  transition:opacity .75s var(--ease) .26s,transform .75s var(--ease) .26s}
+.anim .reveal.in .sec-head h2,.anim .reveal.in .sec-head p{opacity:1;transform:none}
+
+/* about */
+.about-grid img{transition:transform .7s var(--ease),box-shadow .5s ease}
+.anim #about .about-grid>img{opacity:0;transform:translateY(24px) scale(.97);
+  transition:opacity .9s var(--ease) .1s,transform .9s var(--ease) .1s,box-shadow .5s ease}
+.anim #about.in .about-grid>img{opacity:1;transform:none}
+.anim #about .about-grid>div{opacity:0;transform:translateY(22px);
+  transition:opacity .85s var(--ease) .24s,transform .85s var(--ease) .24s}
+.anim #about.in .about-grid>div{opacity:1;transform:none}
+.spec{transition:transform .28s var(--ease),border-color .25s ease,color .25s ease}
+.anim #about .spec{opacity:0;transform:translateY(12px)}
+.anim #about.in .spec{opacity:1;transform:none;transition:opacity .55s var(--ease),transform .55s var(--ease),border-color .25s ease}
+.anim #about.in .spec:nth-child(1){transition-delay:.42s}.anim #about.in .spec:nth-child(2){transition-delay:.5s}
+.anim #about.in .spec:nth-child(3){transition-delay:.58s}.anim #about.in .spec:nth-child(4){transition-delay:.66s}
+.anim #about.in .spec:nth-child(5){transition-delay:.74s}.anim #about.in .spec:nth-child(6){transition-delay:.82s}
+
+/* timeline */
+.anim .timeline::before{transform:scaleY(0);transform-origin:top center;transition:transform 1.5s var(--ease) .2s}
+.anim #experience.in .timeline::before{transform:scaleY(1)}
+.anim #experience .job{opacity:0;transform:translateX(24px);
+  transition:opacity .75s var(--ease),transform .75s var(--ease)}
+.anim #experience.in .job{opacity:1;transform:none}
+.anim #experience.in .job:nth-child(1){transition-delay:.18s}
+.anim #experience.in .job:nth-child(2){transition-delay:.34s}
+.anim #experience.in .job:nth-child(3){transition-delay:.5s}
+.anim #experience.in .job:nth-child(4){transition-delay:.66s}
+.job::before{transition:background .3s ease,transform .35s var(--ease),box-shadow .3s ease}
+.job .date{transition:transform .3s var(--ease),border-color .25s ease}
+
+/* skills */
+.skill{transition:transform .38s var(--ease),box-shadow .38s ease,border-color .3s ease}
+.skill h3 svg{transition:transform .4s var(--ease)}
+.chip{transition:transform .25s var(--ease),border-color .25s ease,color .25s ease,background .25s ease}
+.anim #skills .skill{opacity:0;transform:translateY(24px)}
+.anim #skills.in .skill{opacity:1;transform:none;
+  transition:opacity .75s var(--ease),transform .75s var(--ease),box-shadow .38s ease,border-color .3s ease}
+.anim #skills.in .skill:nth-child(1){transition-delay:.16s,.16s,0s,0s}
+.anim #skills.in .skill:nth-child(2){transition-delay:.28s,.28s,0s,0s}
+.anim #skills.in .skill:nth-child(3){transition-delay:.4s,.4s,0s,0s}
+.anim #skills.in .skill:nth-child(4){transition-delay:.52s,.52s,0s,0s}
+.anim #skills .cred>div{opacity:0;transform:translateY(18px);
+  transition:opacity .75s var(--ease) .55s,transform .75s var(--ease) .55s}
+.anim #skills .cred>div:nth-child(2){transition-delay:.68s}
+.anim #skills.in .cred>div{opacity:1;transform:none}
+
+/* gallery tabs + items */
+.tab{transition:transform .28s var(--ease),background .3s ease,color .25s ease,border-color .25s ease,box-shadow .3s ease}
+.tab:active{transform:scale(.96)}
+.tab[aria-selected="true"]{box-shadow:0 10px 24px rgba(160,106,53,.35)}
+.anim #gallery .tabs{opacity:0;transform:translateY(16px);
+  transition:opacity .7s var(--ease) .3s,transform .7s var(--ease) .3s}
+.anim #gallery.in .tabs{opacity:1;transform:none}
+.g-item{transition:transform .45s var(--ease),box-shadow .45s ease,border-color .3s ease}
+.anim .g-item{opacity:0;transform:translateY(24px) scale(.98);
+  transition:opacity .7s var(--ease),transform .7s var(--ease),box-shadow .45s ease,border-color .3s ease}
+.anim .g-item.in{opacity:1;transform:none}
+.g-btn img{transition:transform .65s var(--ease),filter .5s ease}
+.g-item figcaption{opacity:.92;transform:translateY(6px);transition:opacity .4s ease,transform .45s var(--ease)}
+.g-count{display:inline-block}
+.g-count.pop{animation:countPop .45s var(--ease)}
+@keyframes countPop{0%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:none}}
+
+/* videos */
+.v-card{transition:transform .42s var(--ease),box-shadow .42s ease,border-color .3s ease}
+.v-card video{transition:transform .7s var(--ease)}
+.anim #video .v-card{opacity:0;transform:translateY(28px)}
+.anim #video.in .v-card{opacity:1;transform:none;
+  transition:opacity .85s var(--ease),transform .85s var(--ease),box-shadow .42s ease,border-color .3s ease}
+.anim #video.in .v-card:nth-child(1){transition-delay:.2s,.2s,0s,0s}
+.anim #video.in .v-card:nth-child(2){transition-delay:.36s,.36s,0s,0s}
+
+/* contact */
+.anim .contact h2,.anim .contact .wrap>p,.anim .contact .cta-row{
+  opacity:0;transform:translateY(20px);
+  transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.anim .contact.in h2{opacity:1;transform:none;transition-delay:.1s}
+.anim .contact.in .wrap>p{opacity:1;transform:none;transition-delay:.24s}
+.anim .contact.in .cta-row{opacity:1;transform:none;transition-delay:.38s}
+.anim .contact .ccard{opacity:0;transform:translateY(20px)}
+.anim .contact.in .ccard{opacity:1;transform:none;
+  transition:opacity .75s var(--ease),transform .75s var(--ease),background .25s ease,border-color .25s ease}
+.anim .contact.in .ccard:nth-child(1){transition-delay:.52s,.52s,0s,0s}
+.anim .contact.in .ccard:nth-child(2){transition-delay:.64s,.64s,0s,0s}
+.anim .contact.in .ccard:nth-child(3){transition-delay:.76s,.76s,0s,0s}
+
+/* lightbox */
+.anim .lightbox.open{animation:lbFade .3s ease both}
+@keyframes lbFade{from{opacity:0}to{opacity:1}}
+.anim .lightbox.open img{animation:lbZoom .45s var(--ease) both}
+@keyframes lbZoom{from{opacity:0;transform:scale(.94) translateY(14px)}to{opacity:1;transform:none}}
+.anim .lightbox img.lb-swap{animation:lbSwap .38s var(--ease) both}
+@keyframes lbSwap{from{opacity:.25;transform:scale(.985)}to{opacity:1;transform:none}}
+.lb-btn{transition:transform .28s var(--ease),background .25s ease,border-color .25s ease}
+.lb-btn:hover{background:rgba(70,45,20,.92);border-color:rgba(234,178,106,.7)}
+.lb-close:hover{transform:rotate(90deg) scale(1.06)}
+.lb-prev:hover{transform:translateY(-50%) scale(1.08)}
+.lb-next:hover{transform:translateY(-50%) scale(1.08)}
+
+/* hover interactions (pointer devices only) */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .nav-wa:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(31,170,85,.35);background:#178a44}
+  .btn:hover{transform:translateY(-3px)}
+  .btn-wa:hover{box-shadow:0 14px 30px rgba(31,170,85,.38)}
+  .btn-ghost:hover{box-shadow:0 12px 26px rgba(0,0,0,.28);border-color:rgba(234,178,106,.65)}
+  .float-wa:hover{transform:translateY(-4px) scale(1.05)}
+  .about-grid img:hover{transform:scale(1.018)}
+  .spec:hover{transform:translateY(-3px);border-color:var(--copper);color:var(--ink)}
+  .job:hover::before{background:var(--copper);transform:scale(1.25);box-shadow:0 0 0 6px rgba(201,138,75,.18)}
+  .job:hover .date{transform:translateY(-2px);border-color:var(--copper)}
+  .skill:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--copper)}
+  .skill:hover h3 svg{transform:rotate(-7deg) scale(1.1)}
+  .chip:hover{transform:translateY(-2px);border-color:var(--copper);color:var(--ink)}
+  .tab:hover{transform:translateY(-2px)}
+  .g-item:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(0,0,0,.38);border-color:rgba(201,138,75,.55)}
+  .g-item:hover .g-btn img{transform:scale(1.07)}
+  .g-item:hover figcaption{opacity:1;transform:none}
+  .v-card:hover{transform:translateY(-5px);border-color:rgba(201,138,75,.55)}
+  .v-card:hover video{transform:scale(1.015)}
+  .ccard:hover{transform:translateY(-4px);border-color:rgba(234,178,106,.65)}
+}
+
+/* once an entrance finishes, hover must respond instantly */
+.anim .settled .sec-head .rule,.anim .settled .sec-head h2,.anim .settled .sec-head p,
+.anim .settled .about-grid>img,.anim .settled .about-grid>div,.anim .settled .spec,
+.anim .settled .job,.anim .settled .skill,.anim .settled .cred>div,
+.anim .settled .tabs,.anim .settled .v-card,.anim .settled .ccard,
+.anim .contact.settled h2,.anim .contact.settled .wrap>p,.anim .contact.settled .cta-row{
+  transition-delay:0s!important}
+.anim .settled .skill{transition-duration:.38s}
+.anim .settled .v-card{transition-duration:.42s}
+.anim .settled .ccard{transition-duration:.32s}
+.anim .settled .spec,.anim .settled .tabs{transition-duration:.28s}
+.anim .g-item.g-settled{transition:opacity .45s var(--ease),transform .45s var(--ease),box-shadow .45s ease,border-color .3s ease}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal,.g-item{opacity:1!important;transform:none!important}
+  .g-btn img{transform:none!important}
+  .scroll-progress{display:none}
+}
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<nav class="nav"><div class="wrap nav-in">
+  <a class="brand" href="#top">وليد <span>مجدي</span></a>
+  <div class="nav-links">
+    <a href="#about">حكايتي</a><a href="#experience">رحلتي</a><a href="#skills">مهاراتي</a><a href="#gallery">معرضي</a><a href="#video">فيديو</a><a href="#contact">كلمني</a>
+  </div>
+  <a class="nav-wa" href="https://wa.me/201066911897?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%88%D9%84%D9%8A%D8%AF%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%B5%D9%81%D8%AD%D8%AA%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D8%B5%D8%A9%20%D8%B9%D9%85%D9%84." target="_blank" rel="noopener">واتساب</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <span class="badge"><i></i>أهلًا بيك في معرض شغلي</span>
+      <h1>وليد مجدي بدير محمد</h1>
+      <div class="role">باريستا محترف ومسؤول بار <small>Professional Barista &amp; Barman</small></div>
+      <p class="lead">أنا وليد، باريستا ومسؤول بار بخبرة عملية تتجاوز 10 سنوات في الضيافة والمقاهي والفنادق، وده شغلي اللي بحبه وبتقنه: بستخلص الإسبريسو وبعمل القهوة المقطرة V60، وبحضّر الموهيتو والعصائر الطازجة، وبقطّع وبزيّن الفواكه بإيدي. هدفي دايمًا إن كل كوباية تطلع بنفس الجودة، حتى في عزّ الزحمة، وبالتزام كامل بالنظافة والسلامة الغذائية.</p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/201066911897?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%88%D9%84%D9%8A%D8%AF%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%B5%D9%81%D8%AD%D8%AA%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D8%B5%D8%A9%20%D8%B9%D9%85%D9%84." target="_blank" rel="noopener">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.17c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.29z"/></svg>
+          كلمني واتساب
+        </a>
+        <a class="btn btn-ghost" href="assets/a00.txt" download="CV-وليد-مجدي-بدير-محمد.pdf">تحميل الـCV بالعربية</a>
+        <a class="btn btn-ghost" href="assets/a01.txt" download="CV-Waled-Magdy-Beder-Mohamed-English.pdf" lang="en" dir="ltr">Download CV (English)</a>
+        <a class="btn btn-ghost" href="#gallery">شوف شغلي</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img class="main" src="assets/a02.txt" alt="أنا واقف خلف طبق فاكهة كبير من إعدادي">
+      <div class="portrait-card">
+        <img src="assets/a03.txt" alt="صورتي الشخصية">
+        <div><b>أنا وليد مجدي</b><span>باريستا ومسؤول بار</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>أكثر من 10 سنوات</b><span>خبرة في الضيافة والمقاهي والفنادق</span></div>
+    <div class="stat"><b>37 صورة</b><span>من شغلي الحقيقي في المعرض تحت</span></div>
+    <div class="stat"><b>فيديوهان</b><span>شوفني فيهم وأنا شغال بإيدي</span></div>
+    <div class="stat"><b>عربي وإنجليزي</b><span>بتكلم اللغتين وبخدم بيهم ضيوفي</span></div>
+  </div>
+</div></header>
+
+<main class="wrap">
+
+<section id="about" class="reveal">
+  <div class="sec-head"><div class="rule"></div><h2>دي <em>حكايتي</em></h2></div>
+  <div class="about-grid">
+    <img src="assets/a04.txt" alt="أنا في البار قدام مجموعة مشروبات من إعدادي" loading="lazy">
+    <div>
+      <p>أنا باريستا ومسؤول بار، خبرتي العملية تتجاوز 10 سنوات في الضيافة والمقاهي والفنادق، وشغلي كله حوالين الكوباية اللي توصل للضيف مظبوطة. متخصص في <b>استخلاص الإسبريسو والقهوة المقطرة (V60)</b>، وبحضّر المشروبات الساخنة والباردة: كابتشينو، ماكياتو، موكا ساخنة وباردة، وهوت شوكليت.</p>
+      <p>وبحب شغل <b>الموهيتو والعصائر الطازجة وتقطيع وتزيين الفواكه</b>، وده باين في الصور اللي تحت. اللي يهمني إن الجودة تفضل ثابتة كل مرة، وإني أخلّص بسرعة في أوقات الذروة من غير ما أضحّي بالشكل ولا الطعم، مع متابعة المخزون والالتزام التام بمعايير النظافة والسلامة الغذائية.</p>
+      <p>الصور والفيديوهات اللي في الصفحة دي <b>من شغلي الحقيقي بإيدي</b>، جمعتها هنا عشان تشوف بنفسك أنا بعرف أعمل إيه، من أول فنجان القهوة لحد طبق الفاكهة الكبير.</p>
+      <div class="spec-row">
+        <span class="spec">إسبريسو وV60</span><span class="spec">لاتيه آرت</span><span class="spec">موهيتو وعصائر طازجة</span>
+        <span class="spec">تقطيع وتزيين فواكه</span><span class="spec">إدارة قسم البار</span><span class="spec">مراقبة مخزون</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="reveal">
+  <div class="sec-head"><div class="rule"></div><h2>رحلتي في <em>الشغل</em></h2>
+  <p>دي محطات رحلتي من أول ما بدأت لحد النهاردة، وكل محطة علّمتني حاجة جديدة.</p></div>
+  <div class="timeline">
+    <div class="job">
+      <div class="job-head"><h3>باريستا ومسؤول بار</h3><span class="date">مارس 2021 – نوفمبر 2026</span></div>
+      <ul>
+        <li>كنت بحضّر وبقدّم القهوة والمشروبات الساخنة والباردة وفق أعلى معايير الجودة، عشان الضيف يلاقي نفس الطعم الحلو كل مرة.</li>
+        <li>كنت بدير عمليات قسم البار بالكامل، وخصوصًا في أوقات الذروة، بكفاءة عالية وسرعة من غير لخبطة.</li>
+        <li>كنت براقب مخزون المشروبات والمستلزمات اليومية وبقلّل نسبة الهدر، عشان الشغل ما يقفش أبدًا على حاجة ناقصة.</li>
+        <li>وكنت بحافظ على جاهزية ونظافة منطقة البار ومعدات القهوة طول الوقت، وفق معايير سلامة الغذاء (HACCP).</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head"><h3>باريستا</h3><span class="date">2018 – 2020</span></div>
+      <ul>
+        <li>كنت بعمل الإسبريسو ومشتقاته، والمشروبات الباردة والموهيتو والعصائر الطازجة، وبقطّع وبزيّن الفواكه باحترافية.</li>
+        <li>وكنت بخدم الضيوف بنفسي وأرشّح لكل واحد المشروب اللي يناسب ذوقه.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head"><h3>باريستا</h3><span class="date">2016 – 2018</span></div>
+      <ul>
+        <li>كنت بجهّز المشروبات الساخنة والباردة بكفاءة وسرعة لتلبية طلبات الضيوف، وتعلّمت أجمع بين الجودة والسرعة.</li>
+        <li>وكنت بتابع المخزون الأساسي للبن والمستلزمات التشغيلية اليومية وأدير النواقص.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head"><h3>أخصائي ضيافة وفنادق</h3><span class="date">2012 – 2015</span></div>
+      <ul>
+        <li>بدأت رحلتي في الضيافة والفنادق، وكنت بقدّم خدمات ضيافة في بيئات دولية عالية الوتيرة لزوار من جنسيات متعددة، وتعلّمت إن الابتسامة وحسن الاستقبال نصّ الشغلانة.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <div class="sec-head"><div class="rule"></div><h2>أنا بعرف <em>أعمل إيه</em></h2></div>
+  <div class="skills">
+    <div class="skill">
+      <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c98a4b" stroke-width="2" stroke-linecap="round"><path d="M4 9h13v6a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5V9z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M7 3c0 1-1 1.5-1 2.5M11 3c0 1-1 1.5-1 2.5"/></svg>القهوة والمشروبات الساخنة</h3>
+      <div class="chips"><span class="chip">استخلاص الإسبريسو</span><span class="chip">قهوة مقطرة V60</span><span class="chip">كابتشينو</span><span class="chip">ماكياتو</span><span class="chip">موكا</span><span class="chip">هوت شوكليت</span><span class="chip">لاتيه آرت</span></div>
+    </div>
+    <div class="skill">
+      <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c98a4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1.5 18h-9L6 3z"/><path d="M6.5 9h11"/><path d="M14 3l2.5-1.5"/></svg>البار والمنعشات</h3>
+      <div class="chips"><span class="chip">تحضير الموهيتو</span><span class="chip">عصائر طازجة</span><span class="chip">موكا باردة</span><span class="chip">كوكتيلات فواكه</span><span class="chip">تقطيع وتزيين الفواكه</span></div>
+    </div>
+    <div class="skill">
+      <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c98a4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9L19 19M19 5l-2.1 2.1M7.1 16.9L5 19"/></svg>التشغيل والمعدات</h3>
+      <div class="chips"><span class="chip">معايرة المطاحن وماكينات القهوة</span><span class="chip">الصيانة اليومية والتنظيف الوقائي</span><span class="chip">إدارة ومراقبة المخزون</span><span class="chip">تقليل نسبة الهدر</span><span class="chip">معايير سلامة الغذاء (HACCP)</span><span class="chip">العمل تحت الضغط وساعات الذروة</span></div>
+    </div>
+    <div class="skill">
+      <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c98a4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5"/><path d="M16 5.2a3.5 3.5 0 0 1 0 5.9M18.5 15.4c1.6.7 2.7 2.2 3.1 4.6"/></svg>المهارات الشخصية</h3>
+      <div class="chips"><span class="chip">خدمة العملاء واللباقة</span><span class="chip">ترشيح المشروبات</span><span class="chip">التواصل الفعّال والعمل الجماعي</span><span class="chip">إدارة الوقت والاهتمام بالتفاصيل</span></div>
+    </div>
+  </div>
+  <div class="cred">
+    <div><h3>تعليمي وشهاداتي</h3><p>معايا مؤهل دراسي (دبلوم)، وشهادة خبرة معتمدة بوظيفة باريستا ومسؤول بار عن الفترة من مارس 2021 حتى نوفمبر 2026، وشهادة تدريبية في سلامة الغذاء (<bdi>Food Safety / EFST</bdi>).</p></div>
+    <div><h3>اللغات اللي بتكلمها</h3><p>العربية لغتي الأم، والإنجليزية عندي جيدة جدًا وهي لغة شغلي اليومية.</p></div>
+  </div>
+</section>
+
+<section id="gallery" class="reveal">
+  <div class="sec-head"><div class="rule"></div><h2>معرض <em>شغلي</em></h2>
+  <p>دي صور حقيقية من شغلي بإيدي: كوكتيلات وعصائر، أطباق فاكهة، وقهوة ولاتيه آرت. دوس على أي صورة عشان تكبّرها.</p></div>
+  <div class="tabs" role="tablist" aria-label="تصنيف المعرض">
+    <button type="button" class="tab" role="tab" aria-selected="true" data-filter="all">الكل</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" data-filter="cocktails">كوكتيلات وعصائر</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" data-filter="fruit">أطباق فاكهة</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" data-filter="coffee">قهوة ولاتيه آرت</button>
+  </div>
+  <div class="gallery" id="galleryGrid">
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: أنا شايل كوبي ميلك شيك وردي مزينين بالكريمة"><img src="assets/a05.txt" alt="أنا شايل كوبي ميلك شيك وردي مزينين بالكريمة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة فاخر بالأناناس والفراولة والباشن فروت"><img src="assets/a06.txt" alt="طبق فاكهة فاخر بالأناناس والفراولة والباشن فروت" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل ورقة شجر"><img src="assets/a07.txt" alt="لاتيه آرت على شكل ورقة شجر" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: مجموعة عصائر طازجة ملونة على البار"><img src="assets/a08.txt" alt="مجموعة عصائر طازجة ملونة على البار" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: أنا خلف طبق فاكهة كبير من إعدادي"><img src="assets/a09.txt" alt="أنا خلف طبق فاكهة كبير من إعدادي" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: رسم نجمة بصوص الشوكولاتة على القهوة"><img src="assets/a10.txt" alt="رسم نجمة بصوص الشوكولاتة على القهوة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل شوكولاتة مزين بالكريمة والحلوى الملونة"><img src="assets/a11.txt" alt="كوكتيل شوكولاتة مزين بالكريمة والحلوى الملونة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالمانجو والرمان والكيوي"><img src="assets/a12.txt" alt="طبق فاكهة بالمانجو والرمان والكيوي" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت متناظر في فنجان أسود"><img src="assets/a13.txt" alt="لاتيه آرت متناظر في فنجان أسود" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: صف مشروبات وعصائر متنوعة على البار"><img src="assets/a14.txt" alt="صف مشروبات وعصائر متنوعة على البار" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة طويل للمناسبات بالبطيخ والعنب"><img src="assets/a15.txt" alt="طبق فاكهة طويل للمناسبات بالبطيخ والعنب" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل قلب"><img src="assets/a16.txt" alt="لاتيه آرت على شكل قلب" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل فواكه طبقي مزين بالفراولة والتفاح"><img src="assets/a17.txt" alt="كوكتيل فواكه طبقي مزين بالفراولة والتفاح" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة دائري بالمانجو والشمام والعنب"><img src="assets/a18.txt" alt="طبق فاكهة دائري بالمانجو والشمام والعنب" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: موكا طبقي برسم شوكولاتة على الوجه"><img src="assets/a19.txt" alt="موكا طبقي برسم شوكولاتة على الوجه" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: مجموعة عصائر وكوكتيلات طازجة"><img src="assets/a20.txt" alt="مجموعة عصائر وكوكتيلات طازجة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة كبير بالمانجو والأناناس والعنب"><img src="assets/a21.txt" alt="طبق فاكهة كبير بالمانجو والأناناس والعنب" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل ورقة"><img src="assets/a22.txt" alt="لاتيه آرت على شكل ورقة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: ميلك شيك شوكولاتة مزين بالكريمة وصوص الشوكولاتة"><img src="assets/a23.txt" alt="ميلك شيك شوكولاتة مزين بالكريمة وصوص الشوكولاتة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالبطيخ والكيوي والموز"><img src="assets/a24.txt" alt="طبق فاكهة بالبطيخ والكيوي والموز" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: رسم نجمة بصوص الشوكولاتة"><img src="assets/a25.txt" alt="رسم نجمة بصوص الشوكولاتة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوبا عصير برتقال بتزيين فني بقشر البرتقال"><img src="assets/a26.txt" alt="كوبا عصير برتقال بتزيين فني بقشر البرتقال" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: أنا شايل طبق فاكهة كبير"><img src="assets/a27.txt" alt="أنا شايل طبق فاكهة كبير" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل توليب"><img src="assets/a28.txt" alt="لاتيه آرت على شكل توليب" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل طبقي مزين بالأناناس والفواكه"><img src="assets/a29.txt" alt="كوكتيل طبقي مزين بالأناناس والفواكه" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بيضاوي بالمانجو والبطيخ والكيوي"><img src="assets/a30.txt" alt="طبق فاكهة بيضاوي بالمانجو والبطيخ والكيوي" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: رسم شبكة بصوص الشوكولاتة على القهوة"><img src="assets/a31.txt" alt="رسم شبكة بصوص الشوكولاتة على القهوة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: عصير مانجو مزين بقطعة مانجو على شكل دب"><img src="assets/a32.txt" alt="عصير مانجو مزين بقطعة مانجو على شكل دب" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالأناناس والعنب والمانجو"><img src="assets/a33.txt" alt="طبق فاكهة بالأناناس والعنب والمانجو" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل فواكه مع الأناناس والعنب"><img src="assets/a34.txt" alt="كوكتيل فواكه مع الأناناس والعنب" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة مربع بالكيوي والشمام"><img src="assets/a35.txt" alt="طبق فاكهة مربع بالكيوي والشمام" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل مزين بشرائح التفاح على شكل مروحة"><img src="assets/a36.txt" alt="كوكتيل مزين بشرائح التفاح على شكل مروحة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالكيوي والبطيخ والمانجو"><img src="assets/a37.txt" alt="طبق فاكهة بالكيوي والبطيخ والمانجو" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل فواكه طبقي مزين بالتفاح الأخضر"><img src="assets/a38.txt" alt="كوكتيل فواكه طبقي مزين بالتفاح الأخضر" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق بطيخ وفاكهة مربع الشكل"><img src="assets/a39.txt" alt="طبق بطيخ وفاكهة مربع الشكل" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل شوكولاتة مزين بشرائح الفاكهة"><img src="assets/a40.txt" alt="كوكتيل شوكولاتة مزين بشرائح الفاكهة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: تقديم البطيخ على شكل وردة"><img src="assets/a41.txt" alt="تقديم البطيخ على شكل وردة" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+  </div>
+  <p class="g-count" id="gCount"></p>
+</section>
+
+<section id="video" class="reveal">
+  <div class="sec-head"><div class="rule"></div><h2>شوفني وأنا <em>شغال</em></h2>
+  <p>مقطعان من شغلي داخل البار: وأنا بصبّ العصير وبقدّمه، وأنا بحضّر كوكتيل كيوي من البداية لحد التقديم.</p></div>
+  <div class="videos">
+    <figure class="v-card">
+      <video controls playsinline preload="none" poster="assets/a42.txt" aria-label="فيديو: وأنا بصبّ العصير وبقدّمه">
+        <source src="assets/a43.txt" type="video/mp4">
+      </video>
+      <figcaption class="v-meta">
+        <h3>وأنا بصبّ العصير وبقدّمه</h3>
+        <p>من داخل البار: بصبّ العصير الطازج وبقدّمه للضيوف بنفسي.</p>
+        <span class="v-dur">30 ثانية</span>
+      </figcaption>
+    </figure>
+    <figure class="v-card">
+      <video controls playsinline preload="none" poster="assets/a44.txt" aria-label="فيديو: وأنا بحضّر كوكتيل كيوي من البداية حتى التقديم">
+        <source src="assets/a45.txt" type="video/mp4">
+      </video>
+      <figcaption class="v-meta">
+        <h3>بحضّر كوكتيل كيوي خطوة بخطوة</h3>
+        <p>بحضّر كوكتيل الكيوي من البداية: التحضير والتزيين لحد التقديم.</p>
+        <span class="v-dur">31 ثانية</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+
+<section class="contact reveal" id="contact"><div class="wrap">
+  <h2>حابب نتكلم؟ كلمني على طول</h2>
+  <p>لو عجبك شغلي وحابب تسألني عن أي حاجة، راسلني واتساب مباشرة أو حمّل سيرتي الذاتية بالعربية أو الإنجليزية، وأنا هرد عليك بنفسي.</p>
+  <div class="cta-row">
+    <a class="btn btn-wa" href="https://wa.me/201066911897?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%88%D9%84%D9%8A%D8%AF%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%B5%D9%81%D8%AD%D8%AA%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D8%B5%D8%A9%20%D8%B9%D9%85%D9%84." target="_blank" rel="noopener">راسلني واتساب دلوقتي</a>
+    <a class="btn btn-ghost" href="assets/a00.txt" download="CV-وليد-مجدي-بدير-محمد.pdf">تحميل الـCV بالعربية</a>
+    <a class="btn btn-ghost" href="assets/a01.txt" download="CV-Waled-Magdy-Beder-Mohamed-English.pdf" lang="en" dir="ltr">Download CV (English)</a>
+  </div>
+  <div class="contact-cards">
+    <a class="ccard" href="tel:+201066911897"><span>رقمي / واتساب</span><b><bdi>+20 106 691 1897</bdi></b></a>
+    <a class="ccard" href="mailto:waleedmagdy37@gmail.com"><span>بريدي الإلكتروني</span><b><bdi>waleedmagdy37@gmail.com</bdi></b></a>
+    <div class="ccard"><span>اللغات اللي بتكلمها</span><b>العربية والإنجليزية (لغة العمل)</b></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">أنا وليد مجدي بدير محمد — باريستا ومسؤول بار، وده معرض شغلي</div></footer>
+
+<a class="float-wa" href="https://wa.me/201066911897?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%88%D9%84%D9%8A%D8%AF%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%B5%D9%81%D8%AD%D8%AA%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D8%B5%D8%A9%20%D8%B9%D9%85%D9%84." target="_blank" rel="noopener" aria-label="راسلني واتساب">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.17c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.29z"/></svg>
+</a>
+
+<div class="mobile-bar">
+  <a class="mb-wa" href="https://wa.me/201066911897?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%88%D9%84%D9%8A%D8%AF%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%B5%D9%81%D8%AD%D8%AA%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D8%B5%D8%A9%20%D8%B9%D9%85%D9%84." target="_blank" rel="noopener">واتساب</a>
+  <a class="mb-alt" href="tel:+201066911897">اتصال</a>
+  <a class="mb-alt" href="assets/a00.txt" download="CV-وليد-مجدي-بدير-محمد.pdf">CV بالعربية</a>
+  <a class="mb-alt" href="assets/a01.txt" download="CV-Waled-Magdy-Beder-Mohamed-English.pdf" lang="en" dir="ltr">CV English</a>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="عرض الصورة مكبرة">
+  <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="إغلاق">✕</button>
+  <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="الصورة السابقة">›</button>
+  <img id="lbImg" src="assets/a07.txt" alt="">
+  <div class="lb-cap" id="lbCap"></div>
+  <div class="lb-count" id="lbCount"></div>
+  <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="الصورة التالية">‹</button>
+</div>
+
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.g-item'));
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var count=document.getElementById('gCount');
+  function visible(){return items.filter(function(i){return !i.classList.contains('hide')});}
+  var animOn=document.documentElement.classList.contains('anim');
+  function updateCount(pop){
+    var n=visible().length;
+    count.textContent='دي '+n+' صورة من شغلي';
+    if(pop&&animOn){
+      count.classList.remove('pop');void count.offsetWidth;count.classList.add('pop');
+    }
+  }
+  function replayGallery(){
+    if(!animOn)return;
+    var vis=visible();
+    vis.forEach(function(item,i){
+      item.classList.remove('in');
+      item.style.transitionDelay=Math.min(i*45,360)+'ms';
+    });
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){
+        vis.forEach(function(item){item.classList.add('in')});
+        setTimeout(function(){
+          vis.forEach(function(item){item.style.transitionDelay='';item.classList.add('g-settled')});
+        },1150);
+      });
+    });
+  }
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      if(tab.getAttribute('aria-selected')==='true')return;
+      tabs.forEach(function(t){t.setAttribute('aria-selected','false')});
+      tab.setAttribute('aria-selected','true');
+      var f=tab.getAttribute('data-filter');
+      items.forEach(function(i){
+        i.classList.toggle('hide', f!=='all' && i.getAttribute('data-cat')!==f);
+      });
+      updateCount(true);
+      replayGallery();
+    });
+  });
+  updateCount();
+
+  var lb=document.getElementById('lightbox'), lbImg=document.getElementById('lbImg'),
+      lbCap=document.getElementById('lbCap'), lbCount=document.getElementById('lbCount'), cur=0;
+  function show(idx){
+    var vis=visible(); if(!vis.length)return;
+    cur=((idx%vis.length)+vis.length)%vis.length;
+    var img=vis[cur].querySelector('img');
+    lbImg.src=img.src; lbImg.alt=img.alt;
+    if(animOn&&lb.classList.contains('open')){
+      lbImg.classList.remove('lb-swap');void lbImg.offsetWidth;lbImg.classList.add('lb-swap');
+    }
+    lbCap.textContent=img.alt;
+    lbCount.textContent=(cur+1)+' / '+vis.length;
+  }
+  items.forEach(function(item){
+    item.querySelector('.g-btn').addEventListener('click',function(){
+      var vis=visible();
+      show(vis.indexOf(item));
+      lb.classList.add('open');
+      document.body.style.overflow='hidden';
+      document.getElementById('lbClose').focus();
+    });
+  });
+  function close(){lb.classList.remove('open');document.body.style.overflow='';}
+  document.getElementById('lbClose').addEventListener('click',close);
+  document.getElementById('lbNext').addEventListener('click',function(){show(cur+1)});
+  document.getElementById('lbPrev').addEventListener('click',function(){show(cur-1)});
+  lb.addEventListener('click',function(e){if(e.target===lb)close()});
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')show(cur+1);
+    if(e.key==='ArrowRight')show(cur-1);
+  });
+  var tx=null;
+  lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){
+    if(tx===null)return;
+    var dx=e.changedTouches[0].clientX-tx;
+    if(Math.abs(dx)>45)show(cur+(dx<0?1:-1));
+    tx=null;
+  },{passive:true});
+
+  /* scroll progress + nav shadow */
+  var progress=document.getElementById('scrollProgress');
+  var nav=document.querySelector('.nav');
+  var ticking=false;
+  function onScroll(){
+    var doc=document.documentElement;
+    var max=doc.scrollHeight-window.innerHeight;
+    var ratio=max>0?Math.min(Math.max(window.scrollY/max,0),1):0;
+    if(progress)progress.style.transform='scaleX('+ratio+')';
+    if(nav)nav.classList.toggle('scrolled',window.scrollY>10);
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){
+    if(!ticking){ticking=true;requestAnimationFrame(onScroll);}
+  },{passive:true});
+  window.addEventListener('resize',onScroll,{passive:true});
+  onScroll();
+
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+          setTimeout(function(){en.target.classList.add('settled')},1600);
+        }
+      });
+    },{threshold:0,rootMargin:'0px 0px -12% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+    /* gallery items reveal individually, staggered within each batch */
+    var gio=new IntersectionObserver(function(es){
+      var entering=es.filter(function(en){return en.isIntersecting});
+      entering.forEach(function(en,i){
+        var el=en.target;
+        if(animOn&&!el.classList.contains('in')){
+          el.style.transitionDelay=Math.min(i*60,360)+'ms';
+          setTimeout(function(){el.style.transitionDelay='';el.classList.add('g-settled')},1100);
+        }
+        el.classList.add('in');
+        gio.unobserve(el);
+      });
+    },{threshold:.04,rootMargin:'0px 0px -6% 0px'});
+    items.forEach(function(el){gio.observe(el)});
+
+    /* highlight the nav link of the section in view */
+    var navLinks=[].slice.call(document.querySelectorAll('.nav-links a'));
+    var spy=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-38% 0px -55% 0px'});
+    ['about','experience','skills','gallery','video','contact'].forEach(function(id){
+      var s=document.getElementById(id);if(s)spy.observe(s);
+    });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in','settled')});
+    items.forEach(function(el){el.classList.add('in')});
+  }
+})();
+</script>
+<script>
+(function(){
+ var els=[].slice.call(document.querySelectorAll('[src^="assets/"],[href^="assets/"],[poster^="assets/"]'));
+ var cache={};
+ els.forEach(function(el){
+  var attr=el.hasAttribute('src')&&el.getAttribute('src').indexOf('assets/')===0?'src':(el.hasAttribute('poster')&&el.getAttribute('poster').indexOf('assets/')===0?'poster':'href');
+  var path=el.getAttribute(attr);
+  if(!cache[path]) cache[path]=fetch(path).then(function(r){return r.text()}).then(function(t){
+    var i=t.indexOf('\n'),mime=t.slice(0,i),b64=t.slice(i+1).trim();
+    var bin=atob(b64),bytes=new Uint8Array(bin.length);
+    for(var j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);
+    return URL.createObjectURL(new Blob([bytes],{type:mime}));
+  });
+  cache[path].then(function(u){el.setAttribute(attr,u); if(el.tagName==='VIDEO')el.load();});
+ });
+})();
+</script>
+</body>
+</html>
