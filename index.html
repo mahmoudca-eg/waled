@@ -4,8 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="أنا وليد مجدي بدير محمد، باريستا ومسؤول بار. ده معرض شغلي وحكايتي: قهوة ولاتيه آرت، كوكتيلات وعصائر طازجة، وأطباق فاكهة من إيدي.">
-<link rel="icon" href="data:,">
+<meta name="description" content="أنا وليد مجدي بدير محمد، باريستا ومسؤول بار بخبرة في الإمارات ومصر. ده معرض شغلي وحكايتي: قهوة ولاتيه آرت، كوكتيلات وعصائر طازجة، وأطباق فاكهة من إيدي.">
+<link rel="canonical" href="https://mahmoudca-eg.github.io/waled/">
+<meta name="theme-color" content="#150d06" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6efe4" media="(prefers-color-scheme: light)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="وليد مجدي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="وليد مجدي — باريستا ومسؤول بار">
+<meta property="og:description" content="باريستا ومسؤول بار بخبرة تتجاوز 10 سنوات في دبي والإمارات ومصر: قهوة ولاتيه آرت، كوكتيلات وعصائر طازجة، وأطباق فاكهة. معرض شغلي وسيرتي الذاتية.">
+<meta property="og:url" content="https://mahmoudca-eg.github.io/waled/">
+<meta property="og:image" content="https://mahmoudca-eg.github.io/waled/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="وليد مجدي — باريستا ومسؤول بار">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="وليد مجدي — باريستا ومسؤول بار">
+<meta name="twitter:description" content="باريستا ومسؤول بار بخبرة تتجاوز 10 سنوات: قهوة ولاتيه آرت، كوكتيلات وعصائر، وأطباق فاكهة.">
+<meta name="twitter:image" content="https://mahmoudca-eg.github.io/waled/og-image.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "وليد مجدي بدير محمد",
+  "alternateName": "Waled Magdy Beder Mohamed",
+  "jobTitle": "باريستا ومسؤول بار",
+  "description": "باريستا ومسؤول بار بخبرة تتجاوز 10 سنوات في الضيافة والمقاهي والفنادق في الإمارات ومصر.",
+  "url": "https://mahmoudca-eg.github.io/waled/",
+  "image": "https://mahmoudca-eg.github.io/waled/og-image.jpg",
+  "telephone": "+201066911897",
+  "email": "waleedmagdy37@gmail.com",
+  "knowsLanguage": ["ar", "en"],
+  "knowsAbout": ["Espresso extraction", "V60 pour-over", "Latte art", "Mojito and fresh juices", "Fruit carving", "Bar operations", "HACCP food safety"]
+}
+</script>
 <title>وليد مجدي — باريستا ومسؤول بار</title>
 <script>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim');}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -423,6 +458,30 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
   .g-btn img{transform:none!important}
   .scroll-progress{display:none}
 }
+
+/* print */
+@media print{
+  .nav,.mobile-bar,.float-wa,.scroll-progress,.tabs,.lightbox{display:none!important}
+  .reveal,.g-item,.skill,.job,.spec,.ccard,.v-card{opacity:1!important;transform:none!important}
+  .anim .reveal .sec-head h2,.anim .reveal .sec-head p{opacity:1!important;transform:none!important}
+  body{background:#fff;color:#111;padding-bottom:0}
+  .hero,.contact{background:#fff!important;color:#111!important}
+  .hero .lead,.hero .role small,.contact p{color:#333!important}
+  section{padding:18px 0 4px;break-inside:avoid}
+  .gallery{columns:2}
+  a[href]::after{content:""}
+}
+/* light-theme contrast (AA for small text) */
+@media (prefers-color-scheme: light){
+  :root{--faint:#6f5940; --copper:#8d5a28}
+}
+/* hero heading should not leave a word alone */
+.hero h1{text-wrap:balance}
+/* on phones the photo comes first */
+@media(max-width:900px){.hero-media{order:-1}.hero-grid{padding-top:26px}}
+
+.float-wa{transition:opacity .35s ease,transform .35s ease}
+body:not(.scrolled-far) .float-wa{opacity:0;transform:translateY(12px) scale(.85);pointer-events:none}
 </style>
 </head>
 <body>
@@ -442,27 +501,27 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
       <span class="badge"><i></i>أهلًا بيك في معرض شغلي</span>
       <h1>وليد مجدي بدير محمد</h1>
       <div class="role">باريستا محترف ومسؤول بار <small>Professional Barista &amp; Barman</small></div>
-      <p class="lead">أنا وليد، باريستا ومسؤول بار بخبرة عملية تتجاوز 10 سنوات في الضيافة والمقاهي والفنادق، وده شغلي اللي بحبه وبتقنه: بستخلص الإسبريسو وبعمل القهوة المقطرة V60، وبحضّر الموهيتو والعصائر الطازجة، وبقطّع وبزيّن الفواكه بإيدي. هدفي دايمًا إن كل كوباية تطلع بنفس الجودة، حتى في عزّ الزحمة، وبالتزام كامل بالنظافة والسلامة الغذائية.</p>
+      <p class="lead">أنا وليد، باريستا ومسؤول بار بخبرة عملية تتجاوز 10 سنوات في الضيافة والمقاهي والفنادق في الإمارات ومصر، وده شغلي اللي بحبه وبتقنه: بستخلص الإسبريسو وبعمل القهوة المقطرة V60، وبحضّر الموهيتو والعصائر الطازجة، وبقطّع وبزيّن الفواكه بإيدي. هدفي دايمًا إن كل كوباية تطلع بنفس الجودة، حتى في عزّ الزحمة، وبالتزام كامل بالنظافة والسلامة الغذائية.</p>
       <div class="cta-row">
         <a class="btn btn-wa" href="https://wa.me/201066911897?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%88%D9%84%D9%8A%D8%AF%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%B5%D9%81%D8%AD%D8%AA%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D8%B5%D8%A9%20%D8%B9%D9%85%D9%84." target="_blank" rel="noopener">
           <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.17c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.29z"/></svg>
           كلمني واتساب
         </a>
-        <a class="btn btn-ghost" href="assets/a00.txt" download="CV-وليد-مجدي-بدير-محمد.pdf">تحميل الـCV بالعربية</a>
-        <a class="btn btn-ghost" href="assets/a01.txt" download="CV-Waled-Magdy-Beder-Mohamed-English.pdf" lang="en" dir="ltr">Download CV (English)</a>
+        <a class="btn btn-ghost" href="waled-magdy-cv-arabic.pdf" download="CV-وليد-مجدي-بدير-محمد.pdf">تحميل الـCV بالعربية</a>
+        <a class="btn btn-ghost" href="waled-magdy-cv-english.pdf" download="CV-Waled-Magdy-Beder-Mohamed-English.pdf" lang="en" dir="ltr">Download CV (English)</a>
         <a class="btn btn-ghost" href="#gallery">شوف شغلي</a>
       </div>
     </div>
     <div class="hero-media">
-      <img class="main" src="assets/a02.txt" alt="أنا واقف خلف طبق فاكهة كبير من إعدادي">
+      <img class="main" src="hero.jpg" fetchpriority="high" decoding="async" width="599" height="599" alt="أنا واقف خلف طبق فاكهة كبير من إعدادي">
       <div class="portrait-card">
-        <img src="assets/a03.txt" alt="صورتي الشخصية">
+        <img src="portrait.jpg" width="664" height="760" alt="صورتي الشخصية">
         <div><b>أنا وليد مجدي</b><span>باريستا ومسؤول بار</span></div>
       </div>
     </div>
   </div>
   <div class="stats">
-    <div class="stat"><b>أكثر من 10 سنوات</b><span>خبرة في الضيافة والمقاهي والفنادق</span></div>
+    <div class="stat"><b>10 سنين في الإمارات</b><span>عجمان ودبي، من 2016 لحد 2026</span></div>
     <div class="stat"><b>37 صورة</b><span>من شغلي الحقيقي في المعرض تحت</span></div>
     <div class="stat"><b>فيديوهان</b><span>شوفني فيهم وأنا شغال بإيدي</span></div>
     <div class="stat"><b>عربي وإنجليزي</b><span>بتكلم اللغتين وبخدم بيهم ضيوفي</span></div>
@@ -474,9 +533,9 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
 <section id="about" class="reveal">
   <div class="sec-head"><div class="rule"></div><h2>دي <em>حكايتي</em></h2></div>
   <div class="about-grid">
-    <img src="assets/a04.txt" alt="أنا في البار قدام مجموعة مشروبات من إعدادي" loading="lazy">
+    <img src="about.jpg" width="532" height="798" alt="أنا في البار قدام مجموعة مشروبات من إعدادي" loading="lazy">
     <div>
-      <p>أنا باريستا ومسؤول بار، خبرتي العملية تتجاوز 10 سنوات في الضيافة والمقاهي والفنادق، وشغلي كله حوالين الكوباية اللي توصل للضيف مظبوطة. متخصص في <b>استخلاص الإسبريسو والقهوة المقطرة (V60)</b>، وبحضّر المشروبات الساخنة والباردة: كابتشينو، ماكياتو، موكا ساخنة وباردة، وهوت شوكليت.</p>
+      <p>أنا باريستا ومسؤول بار، خبرتي العملية تتجاوز 10 سنوات في الضيافة والمقاهي والفنادق في الإمارات ومصر، وشغلي كله حوالين الكوباية اللي توصل للضيف مظبوطة. متخصص في <b>استخلاص الإسبريسو والقهوة المقطرة (V60)</b>، وبحضّر المشروبات الساخنة والباردة: كابتشينو، ماكياتو، موكا ساخنة وباردة، وهوت شوكليت.</p>
       <p>وبحب شغل <b>الموهيتو والعصائر الطازجة وتقطيع وتزيين الفواكه</b>، وده باين في الصور اللي تحت. اللي يهمني إن الجودة تفضل ثابتة كل مرة، وإني أخلّص بسرعة في أوقات الذروة من غير ما أضحّي بالشكل ولا الطعم، مع متابعة المخزون والالتزام التام بمعايير النظافة والسلامة الغذائية.</p>
       <p>الصور والفيديوهات اللي في الصفحة دي <b>من شغلي الحقيقي بإيدي</b>، جمعتها هنا عشان تشوف بنفسك أنا بعرف أعمل إيه، من أول فنجان القهوة لحد طبق الفاكهة الكبير.</p>
       <div class="spec-row">
@@ -489,10 +548,11 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
 
 <section id="experience" class="reveal">
   <div class="sec-head"><div class="rule"></div><h2>رحلتي في <em>الشغل</em></h2>
-  <p>دي محطات رحلتي من أول ما بدأت لحد النهاردة، وكل محطة علّمتني حاجة جديدة.</p></div>
+  <p>دي محطات رحلتي من أول ما بدأت في الغردقة وشرم الشيخ، لحد عجمان ودبي، وكل محطة علّمتني حاجة جديدة.</p></div>
   <div class="timeline">
     <div class="job">
       <div class="job-head"><h3>باريستا ومسؤول بار</h3><span class="date">مارس 2021 – نوفمبر 2026</span></div>
+      <div class="org">سوكوترا ريستورانت (<bdi>Yearex Group</bdi>) — دبي، الإمارات</div>
       <ul>
         <li>كنت بحضّر وبقدّم القهوة والمشروبات الساخنة والباردة وفق أعلى معايير الجودة، عشان الضيف يلاقي نفس الطعم الحلو كل مرة.</li>
         <li>كنت بدير عمليات قسم البار بالكامل، وخصوصًا في أوقات الذروة، بكفاءة عالية وسرعة من غير لخبطة.</li>
@@ -501,21 +561,24 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
       </ul>
     </div>
     <div class="job">
-      <div class="job-head"><h3>باريستا</h3><span class="date">2018 – 2020</span></div>
+      <div class="job-head"><h3>باريستا</h3><span class="date"><bdi>2018 – 2020</bdi></span></div>
+      <div class="org">جراند كافيه — كورنيش عجمان، الإمارات</div>
       <ul>
         <li>كنت بعمل الإسبريسو ومشتقاته، والمشروبات الباردة والموهيتو والعصائر الطازجة، وبقطّع وبزيّن الفواكه باحترافية.</li>
         <li>وكنت بخدم الضيوف بنفسي وأرشّح لكل واحد المشروب اللي يناسب ذوقه.</li>
       </ul>
     </div>
     <div class="job">
-      <div class="job-head"><h3>باريستا</h3><span class="date">2016 – 2018</span></div>
+      <div class="job-head"><h3>باريستا</h3><span class="date"><bdi>2016 – 2018</bdi></span></div>
+      <div class="org">لبنانية كافيه — عجمان، الإمارات</div>
       <ul>
         <li>كنت بجهّز المشروبات الساخنة والباردة بكفاءة وسرعة لتلبية طلبات الضيوف، وتعلّمت أجمع بين الجودة والسرعة.</li>
         <li>وكنت بتابع المخزون الأساسي للبن والمستلزمات التشغيلية اليومية وأدير النواقص.</li>
       </ul>
     </div>
     <div class="job">
-      <div class="job-head"><h3>أخصائي ضيافة وفنادق</h3><span class="date">2012 – 2015</span></div>
+      <div class="job-head"><h3>أخصائي ضيافة وفنادق</h3><span class="date"><bdi>2012 – 2015</bdi></span></div>
+      <div class="org">فنادق ومنتجعات — الغردقة وشرم الشيخ، مصر</div>
       <ul>
         <li>بدأت رحلتي في الضيافة والفنادق، وكنت بقدّم خدمات ضيافة في بيئات دولية عالية الوتيرة لزوار من جنسيات متعددة، وتعلّمت إن الابتسامة وحسن الاستقبال نصّ الشغلانة.</li>
       </ul>
@@ -559,43 +622,43 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
     <button type="button" class="tab" role="tab" aria-selected="false" data-filter="coffee">قهوة ولاتيه آرت</button>
   </div>
   <div class="gallery" id="galleryGrid">
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: أنا شايل كوبي ميلك شيك وردي مزينين بالكريمة"><img src="assets/a05.txt" alt="أنا شايل كوبي ميلك شيك وردي مزينين بالكريمة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة فاخر بالأناناس والفراولة والباشن فروت"><img src="assets/a06.txt" alt="طبق فاكهة فاخر بالأناناس والفراولة والباشن فروت" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل ورقة شجر"><img src="assets/a07.txt" alt="لاتيه آرت على شكل ورقة شجر" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: مجموعة عصائر طازجة ملونة على البار"><img src="assets/a08.txt" alt="مجموعة عصائر طازجة ملونة على البار" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: أنا خلف طبق فاكهة كبير من إعدادي"><img src="assets/a09.txt" alt="أنا خلف طبق فاكهة كبير من إعدادي" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: رسم نجمة بصوص الشوكولاتة على القهوة"><img src="assets/a10.txt" alt="رسم نجمة بصوص الشوكولاتة على القهوة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل شوكولاتة مزين بالكريمة والحلوى الملونة"><img src="assets/a11.txt" alt="كوكتيل شوكولاتة مزين بالكريمة والحلوى الملونة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالمانجو والرمان والكيوي"><img src="assets/a12.txt" alt="طبق فاكهة بالمانجو والرمان والكيوي" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت متناظر في فنجان أسود"><img src="assets/a13.txt" alt="لاتيه آرت متناظر في فنجان أسود" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: صف مشروبات وعصائر متنوعة على البار"><img src="assets/a14.txt" alt="صف مشروبات وعصائر متنوعة على البار" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة طويل للمناسبات بالبطيخ والعنب"><img src="assets/a15.txt" alt="طبق فاكهة طويل للمناسبات بالبطيخ والعنب" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل قلب"><img src="assets/a16.txt" alt="لاتيه آرت على شكل قلب" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل فواكه طبقي مزين بالفراولة والتفاح"><img src="assets/a17.txt" alt="كوكتيل فواكه طبقي مزين بالفراولة والتفاح" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة دائري بالمانجو والشمام والعنب"><img src="assets/a18.txt" alt="طبق فاكهة دائري بالمانجو والشمام والعنب" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: موكا طبقي برسم شوكولاتة على الوجه"><img src="assets/a19.txt" alt="موكا طبقي برسم شوكولاتة على الوجه" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: مجموعة عصائر وكوكتيلات طازجة"><img src="assets/a20.txt" alt="مجموعة عصائر وكوكتيلات طازجة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة كبير بالمانجو والأناناس والعنب"><img src="assets/a21.txt" alt="طبق فاكهة كبير بالمانجو والأناناس والعنب" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل ورقة"><img src="assets/a22.txt" alt="لاتيه آرت على شكل ورقة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: ميلك شيك شوكولاتة مزين بالكريمة وصوص الشوكولاتة"><img src="assets/a23.txt" alt="ميلك شيك شوكولاتة مزين بالكريمة وصوص الشوكولاتة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالبطيخ والكيوي والموز"><img src="assets/a24.txt" alt="طبق فاكهة بالبطيخ والكيوي والموز" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: رسم نجمة بصوص الشوكولاتة"><img src="assets/a25.txt" alt="رسم نجمة بصوص الشوكولاتة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوبا عصير برتقال بتزيين فني بقشر البرتقال"><img src="assets/a26.txt" alt="كوبا عصير برتقال بتزيين فني بقشر البرتقال" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: أنا شايل طبق فاكهة كبير"><img src="assets/a27.txt" alt="أنا شايل طبق فاكهة كبير" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل توليب"><img src="assets/a28.txt" alt="لاتيه آرت على شكل توليب" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل طبقي مزين بالأناناس والفواكه"><img src="assets/a29.txt" alt="كوكتيل طبقي مزين بالأناناس والفواكه" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بيضاوي بالمانجو والبطيخ والكيوي"><img src="assets/a30.txt" alt="طبق فاكهة بيضاوي بالمانجو والبطيخ والكيوي" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: رسم شبكة بصوص الشوكولاتة على القهوة"><img src="assets/a31.txt" alt="رسم شبكة بصوص الشوكولاتة على القهوة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: عصير مانجو مزين بقطعة مانجو على شكل دب"><img src="assets/a32.txt" alt="عصير مانجو مزين بقطعة مانجو على شكل دب" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالأناناس والعنب والمانجو"><img src="assets/a33.txt" alt="طبق فاكهة بالأناناس والعنب والمانجو" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل فواكه مع الأناناس والعنب"><img src="assets/a34.txt" alt="كوكتيل فواكه مع الأناناس والعنب" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة مربع بالكيوي والشمام"><img src="assets/a35.txt" alt="طبق فاكهة مربع بالكيوي والشمام" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل مزين بشرائح التفاح على شكل مروحة"><img src="assets/a36.txt" alt="كوكتيل مزين بشرائح التفاح على شكل مروحة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالكيوي والبطيخ والمانجو"><img src="assets/a37.txt" alt="طبق فاكهة بالكيوي والبطيخ والمانجو" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل فواكه طبقي مزين بالتفاح الأخضر"><img src="assets/a38.txt" alt="كوكتيل فواكه طبقي مزين بالتفاح الأخضر" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق بطيخ وفاكهة مربع الشكل"><img src="assets/a39.txt" alt="طبق بطيخ وفاكهة مربع الشكل" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
-        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل شوكولاتة مزين بشرائح الفاكهة"><img src="assets/a40.txt" alt="كوكتيل شوكولاتة مزين بشرائح الفاكهة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
-        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: تقديم البطيخ على شكل وردة"><img src="assets/a41.txt" alt="تقديم البطيخ على شكل وردة" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: أنا شايل كوبي ميلك شيك وردي مزينين بالكريمة"><img src="gallery-01.jpg" width="537" height="716" alt="أنا شايل كوبي ميلك شيك وردي مزينين بالكريمة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة فاخر بالأناناس والفراولة والباشن فروت"><img src="gallery-02.jpg" width="771" height="433" alt="طبق فاكهة فاخر بالأناناس والفراولة والباشن فروت" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل ورقة شجر"><img src="gallery-03.jpg" width="825" height="1100" alt="لاتيه آرت على شكل ورقة شجر" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: مجموعة عصائر طازجة ملونة على البار"><img src="gallery-04.jpg" width="782" height="586" alt="مجموعة عصائر طازجة ملونة على البار" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: أنا خلف طبق فاكهة كبير من إعدادي"><img src="gallery-05.jpg" width="595" height="793" alt="أنا خلف طبق فاكهة كبير من إعدادي" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: رسم نجمة بصوص الشوكولاتة على القهوة"><img src="gallery-06.jpg" width="868" height="868" alt="رسم نجمة بصوص الشوكولاتة على القهوة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل شوكولاتة مزين بالكريمة والحلوى الملونة"><img src="gallery-07.jpg" width="568" height="757" alt="كوكتيل شوكولاتة مزين بالكريمة والحلوى الملونة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالمانجو والرمان والكيوي"><img src="gallery-08.jpg" width="709" height="532" alt="طبق فاكهة بالمانجو والرمان والكيوي" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت متناظر في فنجان أسود"><img src="gallery-09.jpg" width="600" height="800" alt="لاتيه آرت متناظر في فنجان أسود" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: صف مشروبات وعصائر متنوعة على البار"><img src="gallery-10.jpg" width="1100" height="508" alt="صف مشروبات وعصائر متنوعة على البار" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة طويل للمناسبات بالبطيخ والعنب"><img src="gallery-11.jpg" width="639" height="479" alt="طبق فاكهة طويل للمناسبات بالبطيخ والعنب" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل قلب"><img src="gallery-12.jpg" width="491" height="1100" alt="لاتيه آرت على شكل قلب" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل فواكه طبقي مزين بالفراولة والتفاح"><img src="gallery-13.jpg" width="473" height="841" alt="كوكتيل فواكه طبقي مزين بالفراولة والتفاح" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة دائري بالمانجو والشمام والعنب"><img src="gallery-14.jpg" width="631" height="841" alt="طبق فاكهة دائري بالمانجو والشمام والعنب" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: موكا طبقي برسم شوكولاتة على الوجه"><img src="gallery-15.jpg" width="521" height="1100" alt="موكا طبقي برسم شوكولاتة على الوجه" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: مجموعة عصائر وكوكتيلات طازجة"><img src="gallery-16.jpg" width="773" height="580" alt="مجموعة عصائر وكوكتيلات طازجة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة كبير بالمانجو والأناناس والعنب"><img src="gallery-17.jpg" width="519" height="692" alt="طبق فاكهة كبير بالمانجو والأناناس والعنب" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل ورقة"><img src="gallery-18.jpg" width="693" height="923" alt="لاتيه آرت على شكل ورقة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: ميلك شيك شوكولاتة مزين بالكريمة وصوص الشوكولاتة"><img src="gallery-19.jpg" width="821" height="1095" alt="ميلك شيك شوكولاتة مزين بالكريمة وصوص الشوكولاتة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالبطيخ والكيوي والموز"><img src="gallery-20.jpg" width="745" height="558" alt="طبق فاكهة بالبطيخ والكيوي والموز" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: رسم نجمة بصوص الشوكولاتة"><img src="gallery-21.jpg" width="551" height="735" alt="رسم نجمة بصوص الشوكولاتة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوبا عصير برتقال بتزيين فني بقشر البرتقال"><img src="gallery-22.jpg" width="1100" height="825" alt="كوبا عصير برتقال بتزيين فني بقشر البرتقال" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: أنا شايل طبق فاكهة كبير"><img src="gallery-23.jpg" width="664" height="885" alt="أنا شايل طبق فاكهة كبير" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: لاتيه آرت على شكل توليب"><img src="gallery-24.jpg" width="672" height="897" alt="لاتيه آرت على شكل توليب" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل طبقي مزين بالأناناس والفواكه"><img src="gallery-25.jpg" width="546" height="972" alt="كوكتيل طبقي مزين بالأناناس والفواكه" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بيضاوي بالمانجو والبطيخ والكيوي"><img src="gallery-26.jpg" width="660" height="880" alt="طبق فاكهة بيضاوي بالمانجو والبطيخ والكيوي" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="coffee"><button type="button" class="g-btn" aria-label="تكبير الصورة: رسم شبكة بصوص الشوكولاتة على القهوة"><img src="gallery-27.jpg" width="564" height="753" alt="رسم شبكة بصوص الشوكولاتة على القهوة" loading="lazy"></button><figcaption>قهوة ولاتيه آرت</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: عصير مانجو مزين بقطعة مانجو على شكل دب"><img src="gallery-28.jpg" width="619" height="1100" alt="عصير مانجو مزين بقطعة مانجو على شكل دب" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالأناناس والعنب والمانجو"><img src="gallery-29.jpg" width="635" height="846" alt="طبق فاكهة بالأناناس والعنب والمانجو" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل فواكه مع الأناناس والعنب"><img src="gallery-30.jpg" width="619" height="1100" alt="كوكتيل فواكه مع الأناناس والعنب" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة مربع بالكيوي والشمام"><img src="gallery-31.jpg" width="519" height="693" alt="طبق فاكهة مربع بالكيوي والشمام" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل مزين بشرائح التفاح على شكل مروحة"><img src="gallery-32.jpg" width="515" height="687" alt="كوكتيل مزين بشرائح التفاح على شكل مروحة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق فاكهة بالكيوي والبطيخ والمانجو"><img src="gallery-33.jpg" width="1100" height="621" alt="طبق فاكهة بالكيوي والبطيخ والمانجو" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل فواكه طبقي مزين بالتفاح الأخضر"><img src="gallery-34.jpg" width="502" height="893" alt="كوكتيل فواكه طبقي مزين بالتفاح الأخضر" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: طبق بطيخ وفاكهة مربع الشكل"><img src="gallery-35.jpg" width="494" height="660" alt="طبق بطيخ وفاكهة مربع الشكل" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
+        <figure class="g-item" data-cat="cocktails"><button type="button" class="g-btn" aria-label="تكبير الصورة: كوكتيل شوكولاتة مزين بشرائح الفاكهة"><img src="gallery-36.jpg" width="569" height="758" alt="كوكتيل شوكولاتة مزين بشرائح الفاكهة" loading="lazy"></button><figcaption>كوكتيلات وعصائر</figcaption></figure>
+        <figure class="g-item" data-cat="fruit"><button type="button" class="g-btn" aria-label="تكبير الصورة: تقديم البطيخ على شكل وردة"><img src="gallery-37.jpg" width="567" height="756" alt="تقديم البطيخ على شكل وردة" loading="lazy"></button><figcaption>أطباق فاكهة</figcaption></figure>
   </div>
   <p class="g-count" id="gCount"></p>
 </section>
@@ -605,8 +668,8 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
   <p>مقطعان من شغلي داخل البار: وأنا بصبّ العصير وبقدّمه، وأنا بحضّر كوكتيل كيوي من البداية لحد التقديم.</p></div>
   <div class="videos">
     <figure class="v-card">
-      <video controls playsinline preload="none" poster="assets/a42.txt" aria-label="فيديو: وأنا بصبّ العصير وبقدّمه">
-        <source src="assets/a43.txt" type="video/mp4">
+      <video controls playsinline preload="metadata" poster="video-1-poster.jpg" aria-label="فيديو: وأنا بصبّ العصير وبقدّمه">
+        <source src="bar-pouring-juice.mp4" type="video/mp4">
       </video>
       <figcaption class="v-meta">
         <h3>وأنا بصبّ العصير وبقدّمه</h3>
@@ -615,8 +678,8 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
       </figcaption>
     </figure>
     <figure class="v-card">
-      <video controls playsinline preload="none" poster="assets/a44.txt" aria-label="فيديو: وأنا بحضّر كوكتيل كيوي من البداية حتى التقديم">
-        <source src="assets/a45.txt" type="video/mp4">
+      <video controls playsinline preload="metadata" poster="video-2-poster.jpg" aria-label="فيديو: وأنا بحضّر كوكتيل كيوي من البداية حتى التقديم">
+        <source src="kiwi-cocktail.mp4" type="video/mp4">
       </video>
       <figcaption class="v-meta">
         <h3>بحضّر كوكتيل كيوي خطوة بخطوة</h3>
@@ -633,8 +696,8 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
   <p>لو عجبك شغلي وحابب تسألني عن أي حاجة، راسلني واتساب مباشرة أو حمّل سيرتي الذاتية بالعربية أو الإنجليزية، وأنا هرد عليك بنفسي.</p>
   <div class="cta-row">
     <a class="btn btn-wa" href="https://wa.me/201066911897?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%88%D9%84%D9%8A%D8%AF%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%B5%D9%81%D8%AD%D8%AA%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D8%B5%D8%A9%20%D8%B9%D9%85%D9%84." target="_blank" rel="noopener">راسلني واتساب دلوقتي</a>
-    <a class="btn btn-ghost" href="assets/a00.txt" download="CV-وليد-مجدي-بدير-محمد.pdf">تحميل الـCV بالعربية</a>
-    <a class="btn btn-ghost" href="assets/a01.txt" download="CV-Waled-Magdy-Beder-Mohamed-English.pdf" lang="en" dir="ltr">Download CV (English)</a>
+    <a class="btn btn-ghost" href="waled-magdy-cv-arabic.pdf" download="CV-وليد-مجدي-بدير-محمد.pdf">تحميل الـCV بالعربية</a>
+    <a class="btn btn-ghost" href="waled-magdy-cv-english.pdf" download="CV-Waled-Magdy-Beder-Mohamed-English.pdf" lang="en" dir="ltr">Download CV (English)</a>
   </div>
   <div class="contact-cards">
     <a class="ccard" href="tel:+201066911897"><span>رقمي / واتساب</span><b><bdi>+20 106 691 1897</bdi></b></a>
@@ -652,14 +715,14 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
 <div class="mobile-bar">
   <a class="mb-wa" href="https://wa.me/201066911897?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%88%D9%84%D9%8A%D8%AF%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%B5%D9%81%D8%AD%D8%AA%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D8%B5%D8%A9%20%D8%B9%D9%85%D9%84." target="_blank" rel="noopener">واتساب</a>
   <a class="mb-alt" href="tel:+201066911897">اتصال</a>
-  <a class="mb-alt" href="assets/a00.txt" download="CV-وليد-مجدي-بدير-محمد.pdf">CV بالعربية</a>
-  <a class="mb-alt" href="assets/a01.txt" download="CV-Waled-Magdy-Beder-Mohamed-English.pdf" lang="en" dir="ltr">CV English</a>
+  <a class="mb-alt" href="waled-magdy-cv-arabic.pdf" download="CV-وليد-مجدي-بدير-محمد.pdf">CV بالعربية</a>
+  <a class="mb-alt" href="waled-magdy-cv-english.pdf" download="CV-Waled-Magdy-Beder-Mohamed-English.pdf" lang="en" dir="ltr">CV English</a>
 </div>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="عرض الصورة مكبرة">
   <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="إغلاق">✕</button>
   <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="الصورة السابقة">›</button>
-  <img id="lbImg" src="assets/a07.txt" alt="">
+  <img id="lbImg" src="gallery-03.jpg" width="825" height="1100" alt="">
   <div class="lb-cap" id="lbCap"></div>
   <div class="lb-count" id="lbCount"></div>
   <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="الصورة التالية">‹</button>
@@ -762,6 +825,7 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
     var ratio=max>0?Math.min(Math.max(window.scrollY/max,0),1):0;
     if(progress)progress.style.transform='scaleX('+ratio+')';
     if(nav)nav.classList.toggle('scrolled',window.scrollY>10);
+    document.body.classList.toggle('scrolled-far',window.scrollY>520);
     ticking=false;
   }
   window.addEventListener('scroll',function(){
@@ -817,22 +881,6 @@ html[dir="rtl"] .scroll-progress{transform-origin:right center}
   }
 })();
 </script>
-<script>
-(function(){
- var els=[].slice.call(document.querySelectorAll('[src^="assets/"],[href^="assets/"],[poster^="assets/"]'));
- var cache={};
- els.forEach(function(el){
-  var attr=el.hasAttribute('src')&&el.getAttribute('src').indexOf('assets/')===0?'src':(el.hasAttribute('poster')&&el.getAttribute('poster').indexOf('assets/')===0?'poster':'href');
-  var path=el.getAttribute(attr);
-  if(!cache[path]) cache[path]=fetch(path).then(function(r){return r.text()}).then(function(t){
-    var i=t.indexOf('\n'),mime=t.slice(0,i),b64=t.slice(i+1).trim();
-    var bin=atob(b64),bytes=new Uint8Array(bin.length);
-    for(var j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);
-    return URL.createObjectURL(new Blob([bytes],{type:mime}));
-  });
-  cache[path].then(function(u){el.setAttribute(attr,u); if(el.tagName==='VIDEO')el.load();});
- });
-})();
-</script>
+<!-- media are real files now: no decoder needed -->
 </body>
 </html>
